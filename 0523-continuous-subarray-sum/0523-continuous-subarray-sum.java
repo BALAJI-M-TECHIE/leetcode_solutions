@@ -7,7 +7,7 @@ class Solution {
         
         int prefix = 0;
         // checking continues 0,0,0,0 test case : 
-        int last_mod = 0;
+       // int last_mod = 0;
 
         for(int i = 0;i<len;i++)
         {
