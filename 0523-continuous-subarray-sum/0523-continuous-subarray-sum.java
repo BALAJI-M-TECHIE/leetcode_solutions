@@ -25,12 +25,18 @@ class Solution {
               
             }
             
-            if(last_mod !=mod)
+            // if(last_mod !=mod)
+            // {
+            //      map.put(mod,i);
+            // }
+            
+            //  last_mod = mod;
+
+            //the above code can be modified as : 
+            else 
             {
                  map.put(mod,i);
             }
-            
-             last_mod = mod;
         }
         return false;
         
