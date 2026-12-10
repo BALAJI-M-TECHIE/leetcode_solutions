@@ -37,6 +37,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0204-count-primes](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0204-count-primes/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0229-majority-element-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0229-majority-element-ii/) | Medium |
+| [0238-product-of-array-except-self](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -265,6 +266,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0724-find-pivot-index/) | Easy |
