@@ -244,6 +244,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1929-concatenation-of-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2181-merge-nodes-in-between-zeros](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3360-stone-removal-game/) | Easy |
@@ -388,6 +389,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0328-odd-even-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2181-merge-nodes-in-between-zeros](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
