@@ -79,6 +79,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [3467-transform-array-by-parity](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3668-restore-finishing-order](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3668-restore-finishing-order/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3895-count-digit-appearances](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3895-count-digit-appearances/) | Medium |
 | [3898-find-the-degree-of-each-vertex](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3925-concatenate-array-with-reverse/) | Easy |
@@ -155,6 +156,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -203,6 +205,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 | [3895-count-digit-appearances](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3895-count-digit-appearances/) | Medium |
@@ -322,6 +325,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | ------- | ------- |
 | [1323-maximum-69-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1323-maximum-69-number/) | Easy |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
