@@ -73,6 +73,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [2149-rearrange-array-elements-by-sign](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2348-number-of-zero-filled-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2373-largest-local-values-in-a-matrix](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [2942-find-words-containing-character](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2942-find-words-containing-character/) | Easy |
 | [3033-modify-the-matrix](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3033-modify-the-matrix/) | Easy |
@@ -200,6 +201,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2235-add-two-integers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2235-add-two-integers/) | Easy |
+| [2348-number-of-zero-filled-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2469-convert-the-temperature](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2469-convert-the-temperature/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
