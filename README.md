@@ -69,6 +69,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -135,6 +136,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0541-reverse-string-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0541-reverse-string-ii/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
@@ -196,6 +198,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1518-water-bottles](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1518-water-bottles/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2235-add-two-integers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2235-add-two-integers/) | Easy |
 | [2396-strictly-palindromic-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2469-convert-the-temperature](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2469-convert-the-temperature/) | Easy |
@@ -376,6 +379,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0392-is-subsequence](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0978-longest-turbulent-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -387,6 +391,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0713-subarray-product-less-than-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0978-longest-turbulent-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
