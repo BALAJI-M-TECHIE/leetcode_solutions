@@ -61,6 +61,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0978-longest-turbulent-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1288-remove-covered-intervals/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -121,6 +122,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0974-subarray-sums-divisible-by-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
@@ -208,6 +210,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0412-fizz-buzz](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0412-fizz-buzz/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1323-maximum-69-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1323-maximum-69-number/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1518-water-bottles](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1518-water-bottles/) | Easy |
@@ -313,6 +316,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0848-shifting-letters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0848-shifting-letters/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -415,6 +419,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0930-binary-subarrays-with-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0978-longest-turbulent-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
