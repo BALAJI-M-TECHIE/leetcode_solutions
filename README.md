@@ -232,6 +232,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3754-concatenate-non-zero-digits-and-multiply-by-sum-i/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
+| [3894-traffic-signal-color](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3895-count-digit-appearances](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3895-count-digit-appearances/) | Medium |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3918-sum-of-primes-between-number-and-its-reverse/) | Medium |
 | [3945-digit-frequency-score](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3945-digit-frequency-score/) | Easy |
@@ -270,6 +271,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2942-find-words-containing-character](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2942-find-words-containing-character/) | Easy |
 | [3110-score-of-a-string](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3110-score-of-a-string/) | Easy |
+| [3894-traffic-signal-color](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -283,6 +285,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [2243-calculate-digit-sum-of-a-string](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3360-stone-removal-game/) | Easy |
+| [3894-traffic-signal-color](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
