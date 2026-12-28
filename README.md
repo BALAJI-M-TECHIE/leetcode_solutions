@@ -496,4 +496,8 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0176-second-highest-salary](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0176-second-highest-salary/) | Medium |
 <!---LeetCode Topics End-->
