@@ -61,6 +61,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0978-longest-turbulent-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
+| [1124-longest-well-performing-interval](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1288-remove-covered-intervals/) | Medium |
@@ -121,6 +122,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0930-binary-subarrays-with-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0992-subarrays-with-k-different-integers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1124-longest-well-performing-interval](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1189-maximum-number-of-balloons](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
@@ -319,6 +321,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0848-shifting-letters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0848-shifting-letters/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [1124-longest-well-performing-interval](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
@@ -453,6 +456,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0234-palindrome-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [1124-longest-well-performing-interval](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -464,6 +468,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0042-trapping-rain-water](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0496-next-greater-element-i](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [1124-longest-well-performing-interval](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1124-longest-well-performing-interval/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
