@@ -2,6 +2,7 @@ class Solution
 {
     
     
+    // NOTE DONT USE STATIC HERE , THAT WILL AFFECT THE NEXT UPCOMING TEST CASES : 
      String max_len = "";
     public String longestPalindrome(String s) 
     {
