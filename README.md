@@ -72,6 +72,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1539-kth-missing-positive-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1773-count-items-matching-a-rule](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [1929-concatenation-of-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1929-concatenation-of-array/) | Easy |
@@ -263,6 +264,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1189-maximum-number-of-balloons](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1773-count-items-matching-a-rule](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
@@ -325,6 +327,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
