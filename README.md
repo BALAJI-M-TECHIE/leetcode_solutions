@@ -135,6 +135,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0015-3sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0018-4sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
@@ -243,6 +244,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0005-longest-palindromic-substring](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0013-roman-to-integer](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0049-group-anagrams/) | Medium |
@@ -406,6 +408,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0042-trapping-rain-water](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0118-pascals-triangle](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0118-pascals-triangle/) | Easy |
@@ -501,4 +504,8 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | ------- | ------- |
 | [0176-second-highest-salary](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0176-second-highest-salary/) | Medium |
 | [0177-nth-highest-salary](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0177-nth-highest-salary/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
