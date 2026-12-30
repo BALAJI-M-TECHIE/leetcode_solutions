@@ -43,7 +43,7 @@ Arrays.sort(nums);
                 i++;
               
             }
-            else 
+            else if(sum>upper)
             {
                 j--;
             }
