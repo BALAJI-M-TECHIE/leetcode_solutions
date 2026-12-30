@@ -84,6 +84,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2206-divide-array-into-equal-pairs](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
+| [2221-find-triangular-sum-of-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2348-number-of-zero-filled-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2373-largest-local-values-in-a-matrix](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
@@ -228,6 +229,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
+| [2221-find-triangular-sum-of-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2235-add-two-integers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2235-add-two-integers/) | Easy |
 | [2348-number-of-zero-filled-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
@@ -295,6 +297,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2181-merge-nodes-in-between-zeros](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
+| [2221-find-triangular-sum-of-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3360-stone-removal-game/) | Easy |
@@ -352,6 +355,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0204-count-primes](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0204-count-primes/) | Medium |
 | [1492-the-kth-factor-of-n](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2221-find-triangular-sum-of-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [3115-maximum-prime-difference](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3115-maximum-prime-difference/) | Medium |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
@@ -516,4 +520,8 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 <!---LeetCode Topics End-->
