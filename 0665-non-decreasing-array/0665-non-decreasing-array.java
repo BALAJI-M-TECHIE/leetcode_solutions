@@ -1,6 +1,9 @@
 class Solution {
     public boolean checkPossibility(int[] nums) 
     {
+
+        //-- THIS PROBLEM TOOK LOTS AND LOTS OF TIME FOR ME TO COMPLETE : 
+        
         // VERY GOOD PROBLEM : AND TRICKY TOO : 
         // THIS APPROACH WONT WORKS FOR THIS TEST CASE : 
         // [3,4,2,3]  - FALSE 
@@ -131,28 +134,17 @@ class Solution {
         // IDEA -- PUT THE ELEMENTS IN THE ARRAYLIST _ JUST REMOVE THE ELEMENT WHICH IS NOT IN PROPER ORDER : 
 
         // reverse iteration : 
-        //ArrayList<Integer> al =  new ArrayList<>();
+        
 
         int cnt = 0;
         for(int i =nums.length-1;i>=0;i--)
         {
-            if((i-1)>-1 && nums[i]>=nums[i-1]) 
-            {
-                continue;
-            }
-
-            else 
-            {
-               
-
-                if((i+1)<nums.length && ((i-1)>-1) && nums[i-1]<nums[i+1])
+                if((i+1)<nums.length && ((i-1)>-1) && nums[i]<nums[i-1] &&  nums[i-1]<nums[i+1])
                 {      cnt++;           
                     nums[i]=nums[i+1];
                 }
-
-                else 
-                {
-                    
+                else if((i-1)>=0 && nums[i]<nums[i-1])
+                {            
                     if((i-1)>-1 && (i!=nums.length-1))
                     {
                         cnt++;
@@ -163,8 +155,7 @@ class Solution {
                         cnt++;
                         nums[i]=nums[i-1];
                     }
-                }
-            }
+                }        
         }
 
         return cnt<2;
