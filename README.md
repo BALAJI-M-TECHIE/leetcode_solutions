@@ -96,6 +96,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [3364-minimum-positive-sum-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+| [3523-make-array-non-decreasing](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3523-make-array-non-decreasing/) | Medium |
 | [3668-restore-finishing-order](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3668-restore-finishing-order/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3895-count-digit-appearances](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3895-count-digit-appearances/) | Medium |
@@ -380,6 +381,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | ------- | ------- |
 | [1323-maximum-69-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1323-maximum-69-number/) | Easy |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
+| [3523-make-array-non-decreasing](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3523-make-array-non-decreasing/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -477,6 +479,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0503-next-greater-element-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [3523-make-array-non-decreasing](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3523-make-array-non-decreasing/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -488,6 +491,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [0496-next-greater-element-i](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1124-longest-well-performing-interval/) | Medium |
+| [3523-make-array-non-decreasing](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3523-make-array-non-decreasing/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
