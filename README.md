@@ -87,6 +87,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [2206-divide-array-into-equal-pairs](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2348-number-of-zero-filled-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2373-largest-local-values-in-a-matrix](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
@@ -342,6 +343,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -407,6 +409,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [2563-count-the-number-of-fair-pairs](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -450,6 +453,7 @@ A personal collection of LeetCode questions solved to enhance problem-solving an
 | [1248-count-number-of-nice-subarrays](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2110-number-of-smooth-descent-periods-of-a-stock/) | Medium |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/2302-count-subarrays-with-score-less-than-k/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/BALAJI-M-TECHIE/leetcode_solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
